@@ -1,0 +1,153 @@
+/* ============================================================
+   Smart Campus — Overview / Home page styling
+   Add to App.css. Built from your theme.js tokens.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap');
+x
+:root {
+  --navy: #0f1b3d;
+  --navy-light: #16244f;
+  --gold: #d1a94c;
+  --gold-dark: #b8912f;
+  --cream: #f5f2ea;
+  --white: #ffffff;
+  --text-dark: #1a1a1a;
+  --text-muted: #6b7280;
+  --border: #e5e2d8;
+  --radius: 10px;
+  --shadow: 0 1px 3px rgba(15, 27, 61, 0.08);
+}
+
+body {
+  background: var(--cream);
+  font-family: 'Inter', -apple-system, sans-serif;
+  color: var(--text-dark);
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding: 8px 0 32px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1.15;
+  color: var(--navy);
+  margin: 0 0 16px;
+}
+
+.hero p {
+  max-width: 560px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ---------- Stat cards ---------- */
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 12px;
+}
+
+.stat-box {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px 24px 22px;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.stat-box:hover {
+  box-shadow: 0 6px 18px rgba(15, 27, 61, 0.1);
+  transform: translateY(-2px);
+}
+
+.stat-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, var(--gold) 50%, transparent 50%);
+  border-top-right-radius: var(--radius);
+}
+
+.stat-box .number {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  font-size: 32px;
+  color: var(--navy);
+  line-height: 1;
+}
+
+.stat-box .label {
+  margin-top: 8px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+/* ---------- Recent Activity ---------- */
+
+h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  font-size: 21px;
+  color: var(--navy);
+}
+
+.room-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--white);
+  box-shadow: var(--shadow);
+  margin-top: 16px;
+}
+
+.card {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s ease;
+}
+
+.card:last-child {
+  border-bottom: none;
+}
+
+.card:hover {
+  background: var(--cream);
+}
+
+.card p:first-child {
+  font-size: 14px;
+  color: var(--text-dark);
+}
+
+.card p:last-child {
+  margin-top: 4px !important;
+  color: var(--text-muted) !important;
+}
